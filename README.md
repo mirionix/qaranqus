@@ -14,7 +14,7 @@ Qaranquş is a silver twin-boom UAV by [Mirkamil Quluzadə](https://github.com/m
 | Type | Fixed-wing UAV, twin-boom tail |
 | Propulsion | Electric motor with a pusher propeller |
 | Launch | By hand |
-| Flight controller | **Yerli FC**, our own local flight controller, running ArduPlane |
+| Flight controller | **Yerli FC**, our own local flight controller, running **Sea iNav** |
 | Configurator | Our own configurator, written in **Sea**, a programming language with Azerbaijani syntax |
 | GPS | CUAV Neo v2 Pro |
 | Camera | RunCam 2 |
@@ -60,7 +60,7 @@ Altitude values are approximate.
 
 ## Haqqında
 
-Qaranquş gümüşü rəngli yerli, milli pilotsuz uçuş aparatıdır. Üzərində yerli uçuş kontrolleri (Yerli FC) işləyir. Konfiquratoru da özümüz yazmışıq: o, sintaksisi Azərbaycan dilində olan Sea proqramlaşdırma dilindədir. 12 dekabr 2026-cı il sınağında təyyarə AUTO və CIRCLE rejimlərində avtopilotla uçub.
+Qaranquş gümüşü rəngli yerli, milli pilotsuz uçuş aparatıdır. Üzərində yerli uçuş kontrolleri (Yerli FC) və Sea iNav işləyir. Konfiquratoru da özümüz yazmışıq: o, sintaksisi Azərbaycan dilində olan Sea proqramlaşdırma dilindədir. 12 dekabr 2026-cı il sınağında təyyarə AUTO və CIRCLE rejimlərində avtopilotla uçub.
 
 > This repository presents the project. Source code and design files are not published.
 > Bu repo layihəni təqdim edir. Kodlar və çertyojlar paylaşılmır.
